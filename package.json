@@ -1,0 +1,14 @@
+{
+  "name": "dreamspace-scroll-animation",
+  "version": "1.0.0",
+  "description": "Butter-smooth mobile-responsive frame-by-frame scroll animation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "private": true
+}

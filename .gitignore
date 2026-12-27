@@ -1,0 +1,9 @@
+node_modules/
+originals_backup/
+stitch_ref/code.html
+stitch_ref/screen.png
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db

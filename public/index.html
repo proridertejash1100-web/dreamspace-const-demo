@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#16130f" />
+  <title>Dreamspace Realtors — Curated Land &amp; Plots in Ranchi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Raleway:wght@400;500;600&family=Red+Hat+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=4" />
+</head>
+<body>
+  <!-- Transparent Glassmorphic Navigation Bar -->
+  <header id="site-navbar" class="navbar">
+    <div class="container nav-inner">
+      <a href="#track" class="brand" aria-label="Dreamspace Realtors Ranchi">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 20h16M6 20V8l6-4 6 4v12M9 20v-6h6v6" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Dreamspace</strong>
+          <small>Realtors • Ranchi</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#track">Walkthrough</a>
+        <a href="#plots">Plots &amp; Land</a>
+        <a href="#advisory">Buy &amp; Sell</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:+919431530569" class="nav-phone">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <span>+91 94315 30569</span>
+        </a>
+        <a href="#advisory" class="btn btn-outline btn-sm">Schedule visit</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Scroll Animation (app.js untouched) with Dreamspace Hero UI layered above -->
+  <main class="track" id="track" aria-label="Scroll-driven architectural animation">
+    <div class="stage">
+      <canvas id="canvas" aria-hidden="true"></canvas>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="hero-overlay" id="hero-overlay">
+        <!-- Phase 1: Business name shown centered for 3 seconds -->
+        <div class="hero-intro-name" id="hero-intro-name">
+          <p class="hero-wordmark">DREAMSPACE</p>
+          <p class="hero-submark">Realtors • Ranchi</p>
+        </div>
+
+        <!-- Phase 2: Features split Left & Right after 3 seconds -->
+        <div class="hero-split" id="hero-split" aria-hidden="true">
+          <div class="hero-col hero-col-left">
+            <span class="badge badge-accent">
+              <span class="dot" aria-hidden="true"></span>
+              <span>Ratu Road, Ranchi • Open 24 Hours</span>
+            </span>
+            <h1 class="hero-title">Curated Land &amp; Plots in Ranchi</h1>
+            <p class="hero-copy">
+              Verified titles, transparent pricing, and private on-site tours across Ranchi’s prime corridors.
+            </p>
+            <div class="hero-cta">
+              <a href="#plots" class="btn btn-accent">
+                <span>Explore plots</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 5v14m0 0l-6-6m6 6l6-6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-col hero-col-right">
+            <span class="badge">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 7.1-1.01L12 2z" />
+              </svg>
+              <span>4.6 / 5 (30 Google Reviews)</span>
+            </span>
+
+            <ul class="hero-features">
+              <li>
+                <strong>Title &amp; Khatiyan Check</strong>
+                <span>Deed, mutation &amp; demarcation verified</span>
+              </li>
+              <li>
+                <strong>Direct Owner Pricing</strong>
+                <span>Clear katha &amp; decimal valuations</span>
+              </li>
+              <li>
+                <strong>24-Hour Advisory</strong>
+                <span>Phone &amp; WhatsApp private site visits</span>
+              </li>
+            </ul>
+
+            <div class="hero-cta hero-cta-right">
+              <a href="#advisory" class="btn btn-outline">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82zM7 7h.01" />
+                </svg>
+                <span>List your land</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Plots & Land Parcels -->
+  <section id="plots" class="section plots-section">
+    <div class="container">
+      <div class="section-head">
+        <div class="head-copy">
+          <span class="eyebrow">Ranchi Micro-Markets</span>
+          <h2>Prime Plots &amp; Land Parcels</h2>
+          <p class="muted">Handpicked residential, commercial, and estate plots across Ranchi’s highest-appreciation corridors.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter plots by category">
+          <button type="button" class="filter-btn is-active" data-filter="all">All parcels</button>
+          <button type="button" class="filter-btn" data-filter="residential">Residential</button>
+          <button type="button" class="filter-btn" data-filter="commercial">Commercial</button>
+        </div>
+      </div>
+
+      <div class="plot-list">
+        <article class="plot-card" data-category="residential">
+          <div class="plot-media">
+            <img src="/assets/image_1.png" alt="Gated residential plot development near Ratu Road, Ranchi at dusk" loading="lazy" decoding="async" />
+            <span class="plot-tag">Ready for Registry</span>
+          </div>
+          <div class="plot-body">
+            <div>
+              <h3>Ratu Road — Amrud Bagan</h3>
+              <p class="plot-spec">3.5 Katha (2,520 sq. ft.) • East Facing</p>
+              <p class="plot-desc">Level residential plot minutes from Blue Crystal Hotel with 25-ft paved approach road and boundary wall.</p>
+            </div>
+            <div class="plot-foot">
+              <span class="plot-price">₹42L / Katha</span>
+              <a href="#advisory" class="btn btn-accent-ghost btn-sm">Book site tour</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="plot-card is-reverse" data-category="residential">
+          <div class="plot-media">
+            <img src="/assets/image_2.png" alt="Kanke Dam enclave villa plot overlooking water and greenery at twilight" loading="lazy" decoding="async" />
+            <span class="plot-tag">Corner Plot</span>
+          </div>
+          <div class="plot-body">
+            <div>
+              <h3>Kanke Dam Enclave</h3>
+              <p class="plot-spec">5.0 Katha (3,600 sq. ft.) • North-East</p>
+              <p class="plot-desc">Quiet villa parcel overlooking mature greenery near Kanke Road, ideal for a bespoke contemporary home.</p>
+            </div>
+            <div class="plot-foot">
+              <span class="plot-price">₹54L / Katha</span>
+              <a href="#advisory" class="btn btn-accent-ghost btn-sm">Book site tour</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="plot-card" data-category="commercial">
+          <div class="plot-media">
+            <img src="/assets/image_3.png" alt="Commercial frontage land parcel on Ranchi Ring Road at dusk" loading="lazy" decoding="async" />
+            <span class="plot-tag">Highway Frontage</span>
+          </div>
+          <div class="plot-body">
+            <div>
+              <h3>Ring Road Commercial</h3>
+              <p class="plot-spec">12 Decimal (5,227 sq. ft.) • 80-ft Front</p>
+              <p class="plot-desc">High-visibility commercial land suited for showrooms, clinics, or boutique mixed-use developments.</p>
+            </div>
+            <div class="plot-foot">
+              <span class="plot-price">₹36L / Decimal</span>
+              <a href="#advisory" class="btn btn-accent-ghost btn-sm">Book site tour</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Metrics Strip -->
+  <section class="metrics-section" aria-label="Key highlights">
+    <div class="container metrics-grid">
+      <div class="metric-card">
+        <strong class="text-accent">4.6 / 5</strong>
+        <span>Google Rating across 30 client reviews</span>
+      </div>
+      <div class="metric-card">
+        <strong>24 Hours</strong>
+        <span>Direct phone &amp; WhatsApp advisory</span>
+      </div>
+      <div class="metric-card">
+        <strong>100%</strong>
+        <span>CNT-verified &amp; clear-title land parcels</span>
+      </div>
+      <div class="metric-card">
+        <strong>Ratu Rd</strong>
+        <span>Opposite Blue Crystal Hotel, Kumhartoli</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Advisory & Inquiry Form -->
+  <section id="advisory" class="section advisory-section">
+    <div class="container advisory-grid">
+      <div class="form-card">
+        <h3>Request a Private Site Visit</h3>
+        <p class="muted">Share your plot requirement or land details. Our Ratu Road desk responds 24 hours a day.</p>
+
+        <form id="inquiry-form" class="inquiry-form">
+          <div class="form-row">
+            <label>
+              <span>Full name</span>
+              <input id="client-name" type="text" required placeholder="Anurag Verma" />
+            </label>
+            <label>
+              <span>Phone / WhatsApp</span>
+              <input id="client-phone" type="tel" required placeholder="+91 98351 00000" />
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              <span>I want to</span>
+              <select id="client-intent">
+                <option value="buy">Buy a plot / land parcel</option>
+                <option value="sell">Sell my land in Ranchi</option>
+                <option value="valuation">Request plot valuation</option>
+              </select>
+            </label>
+            <label>
+              <span>Preferred locality</span>
+              <input id="client-area" type="text" placeholder="Ratu Rd, Kanke, Ring Road..." />
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-accent">
+            <span>Send inquiry</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14m0 0l-6-6m6 6l-6 6" />
+            </svg>
+          </button>
+
+          <p id="form-feedback" class="form-feedback" hidden>
+            Thank you. Your request is logged—call or WhatsApp +91 94315 30569 anytime for immediate assistance.
+          </p>
+        </form>
+      </div>
+
+      <div class="advisory-info">
+        <span class="eyebrow">Buy or Sell with Confidence</span>
+        <h2>Transparent Plot Advisory for Buyers &amp; Landowners</h2>
+        <p class="muted">
+          Whether you are acquiring a residential plot near Ratu Road or selling ancestral land anywhere in Ranchi, our team handles title due diligence, market valuation, and verified buyer introductions.
+        </p>
+
+        <div class="feature-list">
+          <article class="feature-card">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <path d="M9 12l2 2 4-4" />
+            </svg>
+            <div>
+              <h4>Title &amp; Khatiyan Check</h4>
+              <p>Every plot undergoes deed, mutation, and demarcation verification before listing.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+            <div>
+              <h4>Direct Owner Pricing</h4>
+              <p>Clear katha and decimal valuations with zero hidden brokerage surprises.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="advisory-cta">
+          <a href="https://wa.me/919431530569" target="_blank" rel="noopener noreferrer" class="btn btn-accent-ghost">Chat on WhatsApp</a>
+          <a href="tel:+919431530569" class="btn btn-outline">Call +91 94315 30569</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" class="section reviews-section">
+    <div class="container reviews-grid">
+      <div class="reviews-head">
+        <span class="eyebrow">Verified Client Feedback</span>
+        <h2>Rated 4.6 / 5 on Google (30 Reviews)</h2>
+        <a href="https://maps.google.com/?q=Dreamspace+Realtors+Ratu+Rd+Kumhartoli+Ranchi+Jharkhand+834001" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Open Google Maps listing</a>
+      </div>
+
+      <div class="reviews-cards">
+        <article class="review-card">
+          <div class="review-top">
+            <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <span class="review-role">Rajeshwari Prasad • Plot Buyer</span>
+          </div>
+          <p>“Clear paperwork and patient site visits near Ratu Road. They showed us verified registry papers before we paid any token.”</p>
+        </article>
+
+        <div class="reviews-pair">
+          <article class="review-card">
+            <div>
+              <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+              <p>“Sold our 4 katha family plot off Kanke Road within six weeks. Honest market guidance and smooth coordination.”</p>
+            </div>
+            <footer>
+              <strong>Sandeep Tigga</strong>
+              <span class="review-role">Landowner</span>
+            </footer>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <span class="stars" aria-label="4.5 out of 5 stars">★★★★☆</span>
+              <p>“Easy to reach their office opposite Blue Crystal Hotel. Good options for both residential and commercial plots.”</p>
+            </div>
+            <footer>
+              <strong>Neha Kumari</strong>
+              <span class="review-role">Investor</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 20h16M6 20V8l6-4 6 4v12M9 20v-6h6v6" />
+            </svg>
+          </span>
+          <strong class="footer-name">Dreamspace Realtors</strong>
+        </div>
+        <p class="muted">Helping people explore buying and selling verified plots and land across Ranchi, Jharkhand.</p>
+        <p class="status-line"><span class="dot" aria-hidden="true"></span>Open 24 hours • Google Rating 4.6/5 (30 reviews)</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Ranchi Office</h4>
+        <p class="muted">
+          Ratu Rd, opposite Blue Crystal Hotel,<br />
+          Amrud Bagan, Kumhartoli,<br />
+          Ranchi, Jharkhand 834001
+        </p>
+        <a href="https://maps.google.com/?q=Ratu+Rd,+opposite+Blue+Crystal+Hotel,+Amrud+Bagan,+Kumhartoli,+Ranchi,+Jharkhand+834001" target="_blank" rel="noopener noreferrer" class="map-link">Open the listing on Google Maps ↗</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Direct Desk</h4>
+        <a href="tel:+919431530569" class="mono-link">+91 94315 30569 (Phone / WhatsApp)</a>
+        <a href="mailto:info@dreamspacerealtors.com" class="mono-link muted">info@dreamspacerealtors.com</a>
+      </div>
+    </div>
+
+    <div class="container map-wrap">
+      <div class="map-frame">
+        <iframe
+          title="Dreamspace Realtors Ranchi Office Location"
+          src="https://maps.google.com/maps?q=Ratu%20Rd,%20opposite%20Blue%20Crystal%20Hotel,%20Amrud%20Bagan,%20Kumhartoli,%20Ranchi,%20Jharkhand%20834001&t=&z=16&ie=UTF8&iwloc=&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+  </footer>
+
+  <!-- app.js is untouched; ui.js only handles navbar, 3s intro, overlay fade, filters & form -->
+  <script src="/app.js?v=1" defer></script>
+  <script src="/ui.js?v=4" defer></script>
+</body>
+</html>
