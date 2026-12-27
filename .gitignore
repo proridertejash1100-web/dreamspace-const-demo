@@ -1,4 +1,6 @@
 node_modules/
+dist/
+.netlify/
 originals_backup/
 stitch_ref/code.html
 stitch_ref/screen.png
